@@ -61,7 +61,7 @@ class SpringBootStarters(
     private val dependencyVersions: DependencyVersions
 ) : Starters(dependencyHandlerScope, "org.springframework.boot") {
 
-    fun springBoot() = implementation("org.springframework.boot:spring-boot-starter")
+    fun springBoot() = implementation("spring-boot-starter")
 
     fun webFlux() = implementation("spring-boot-starter-webflux")
 
